@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-blue-50">
+    <header class="border-b border-gray-300 shadow-md shadow-black/30 mb-4 bg-white">
+        <div class="py-4 px-6">
+            <div class="flex flex-col items-center space-y-4 md:flex-row justify-between md:space-y-0">
+                <a href="/" class="font-bold text-2xl">Clouding</a>
+
+                <div class="flex space-x-4">
+                    <button class="font-semibold transform transition duration-300 hover:scale-105 hover:font-bold hover:text-blue-500">About</button>
+                    <button class="font-semibold transform transition duration-300 hover:scale-105 hover:font-bold hover:text-blue-500">Service</button>
+                    <button class="font-semibold transform transition duration-300 hover:scale-105 hover:font-bold hover:text-blue-500">Solutions</button>
+                    <button class="font-semibold transform transition duration-300 hover:scale-105 hover:font-bold text-blue-500">Pricing</button>
+                    <button class="font-semibold transform transition duration-300 hover:scale-105 hover:font-bold hover:text-blue-500">Partners</button>
+                </div>
+
+                <div>
+                    <button class="py-2 px-6 bg-blue-400 rounded-full font-semibold text-white transform transition duration-300 hover:scale-[1.03] hover:bg-blue-700">Sign in</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto py-6 px-6">
+        <h2 class="text-center font-bold text-4xl mb-8">OUR PLANS</h2>
+        <div class="columns-1 md:grid md:grid-cols-3 gap-6 space-y-6 md:space-y-0">
+            <div class="bg-gray-50 transform transition duration-300 hover:scale-[1.03] hover:bg-blue-300/10 flex flex-col items-center border border-2 border-gray-400 p-6 rounded-xl">
+                <img class="-mb-10" src="images/cloud_personal.png" alt="">
+
+                <div class="flex flex-col space-y-4 items-center">
+                    <div class="text-center font-semibold text-blue-500 text-md uppercase">
+                        <h2 class="text-gray-600 font-extrabold text-lg">FOR INDIVIDUALS</h2>
+                        <ul>
+                            <ol class="border-b py-4 border-gray-300 border-b-2">1 user</ol>
+                            <ol class="border-b py-4 border-gray-300 border-b-2">3 months data retention</ol>
+                            <ol class="border-b py-4 border-gray-300 border-b-2">Advanced Editor AI Assistant</ol>
+                        </ul>
+                    </div>
+
+                    <div class="flex flex-col items-center justify-between space-y-2">
+                        <div class="flex space-x-8">
+                            <button class="flex items-center gap-x-2"><input type="radio" name="subs" value="monthly" id="rad-1" checked>Monthly</button>
+                            <button class="flex items-center gap-x-2"><input type="radio" name="subs" value="yearly" id="rad-2">Yearly</button>
+                        </div>
+                        <h2 class="font-bold text-2xl text-blue-700">$ 49.90</h2>
+                        <button class="py-2 px-8 bg-blue-500 rounded-full text-white font-semibold transform transition duration-300 hover:bg-blue-700">SUBSCRIBE NOW</button>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-gray-50 transform transition duration-300 hover:scale-[1.03] hover:bg-blue-300/10 flex flex-col items-center border border-2 border-gray-400 p-6 rounded-xl">
+                <img class="-mb-10" src="images/cloud_smallteam.png" alt="">
+
+                <div class="flex flex-col space-y-4 items-center">
+                    <div class="text-center font-semibold text-blue-500 text-md uppercase">
+                        <h2 class="text-gray-600 font-extrabold text-lg">FOR SMALL TEAM</h2>
+                        <ul>
+                            <ol class="border-b py-4 border-gray-300 border-b-2">50 users</ol>
+                            <ol class="border-b py-4 border-gray-300 border-b-2">1 years data retention</ol>
+                            <ol class="border-b py-4 border-gray-300 border-b-2">Unlimited Editor AI Assistant</ol>
+                            <ol class="border-b py-4 border-gray-300 border-b-2">Shared space with role permissions</ol>
+                        </ul>
+                    </div>
+
+                    <div class="flex flex-col items-center justify-between space-y-2">
+                        <div class="flex space-x-8">
+                            <button class="flex items-center gap-x-2"><input type="radio" name="subs" value="monthly" id="rad-1" checked>Monthly</button>
+                            <button class="flex items-center gap-x-2"><input type="radio" name="subs" value="yearly" id="rad-2">Yearly</button>
+                        </div>
+                        <h2 class="font-bold text-2xl text-blue-700">$ 100</h2>
+                        <button class="py-2 px-8 bg-blue-500 rounded-full text-white font-semibold transform transition duration-300 hover:bg-blue-700">SUBSCRIBE NOW</button>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-gray-50 transform transition duration-300 hover:scale-[1.03] hover:bg-blue-300/10 flex flex-col items-center border border-2 border-gray-400 p-6 rounded-xl">
+                <img class="-mb-10" src="images/cloud_enterprise.png" alt="">
+
+                <div class="flex flex-col space-y-4 items-center">
+                    <div class="text-center font-semibold text-blue-500 text-md uppercase">
+                        <h2 class="text-gray-600 font-extrabold text-lg">Enterprise</h2>
+                        <ul>
+                            <ol class="border-b py-4 border-gray-300 border-b-2">Unlimited users</ol>
+                            <ol class="border-b py-4 border-gray-300 border-b-2">2 years data retention</ol>
+                            <ol class="border-b py-4 border-gray-300 border-b-2">Unlimited AI Assistant</ol>
+                            <ol class="border-b py-4 border-gray-300 border-b-2">Unlimited Editor with OTA updates</ol>
+                            <ol class="border-b py-4 border-gray-300 border-b-2">Shared space with role permissions</ol>
+                            <ol class="border-b py-4 border-gray-300 border-b-2">Enterprise Advanced support</ol>
+                        </ul>
+                    </div>
+
+                    <div class="flex flex-col items-center justify-between space-y-2">
+                        <button class="py-2 px-8 bg-blue-500 rounded-full text-white font-semibold transform transition duration-300 hover:bg-blue-700">CONTACT US</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
